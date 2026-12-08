@@ -1,0 +1,20 @@
+{
+  "name": "twilio-media-streams-alfred",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bidirectional Twilio Media Streams bridge: mulaw audio, Deepgram STT/TTS, and an Alfred persona on any OpenAI-compatible chat API.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dry-run": "node scripts/dry-run.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "twilio": "^5.10.4",
+    "ws": "^8.18.3"
+  }
+}
